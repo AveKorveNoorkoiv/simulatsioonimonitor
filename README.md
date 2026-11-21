@@ -13,7 +13,7 @@ Patsiendimonitori simulaator tervishoiuõppe simulatsioonideks. Instruktor muuda
 - Alarmid ja helid, valmisstsenaariumid, CPR-metronoom
 - Defibrillaator: AED, manuaalne laadimine ja šokk, sünkroonne kardioversioon (SYNC), väline stimulatsioon
 - Sündmuste logi järelaruteluks
-- Viis keelt: eesti, inglise, saksa, hispaania ja prantsuse (ka sisseehitatud kasutusjuhend)
+- Kuus keelt: eesti, inglise, saksa, hispaania, prantsuse ja läti (ka sisseehitatud kasutusjuhend). Läti tõlge on katsetamiseks ja selle vaatavad üle Läti kolleegid.
 
 ## Kasutamine
 
