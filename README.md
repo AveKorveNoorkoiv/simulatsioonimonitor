@@ -30,6 +30,10 @@ Avalehel on kolm valikut:
 
 Wifi-ühendus kasutab seadmetevahelist otseühendust (WebRTC). Mõlemad seadmed vajavad internetti. Kui asutuse võrk otseühendust ei luba, kasuta telefoni levi või külalisvõrku.
 
+## Kasutusstatistika
+
+Kui monitor avatakse GitHub Pagesi aadressilt, loendatakse anonüümselt lehe avamised, valitud režiim (uus või jätkatud sessioon, üks arvuti, kahe akna režiim, wifi) ja keel. Kasutatakse teenust [GoatCounter](https://www.goatcounter.com/): küpsiseid ei kasutata, nimesid, IP-aadresse, ühenduskoode ega patsiendi näitajaid ei salvestata. Kui fail avatakse arvutist (`file://`) või internetti pole, ei saadeta midagi. Täpsemalt kasutusjuhendi jaotises 7.
+
 ## Kolmanda osapoole teegid
 
 Laaditakse ainult wifi-ühenduse loomisel, cdn.jsdelivr.net kaudu:
