@@ -28,11 +28,18 @@ Avalehel on kolm valikut:
 | **Üks arvuti + projektor** | Vajuta **Juhtpult → Ava instruktori aken**, lohista monitori aken projektorile |
 | Ilma internetita | Laadi `index.html` alla ja ava see arvutis. Kahe akna režiim töötab ka ilma internetita |
 
-Wifi-ühendus kasutab seadmetevahelist otseühendust (WebRTC). Mõlemad seadmed vajavad internetti. Kui asutuse võrk otseühendust ei luba, kasuta telefoni levi või külalisvõrku.
+### Wifi-ühendus
+
+- Sessiooni loonud seade on **juhtpult**. Teine seade liitub koodi või QR-koodiga kas **monitorina** või **teise puldina** (juhtpuldis QR-koodi kohal valik „Monitorile“ / „Teisele puldile“, ooteekraanil „Ühenda monitorina“ / „Ühenda puldina“). Seadme roll on kirjas juhtpuldi ülaosas.
+- Ühendus kasutab seadmetevahelist otseühendust (WebRTC). Mõlemad seadmed vajavad internetti.
+- Kui brauser küsib luba **seadmete leidmiseks kohalikus võrgus**, vali **Luba**. Keelatud loa korral näitab leht, kuidas seda muuta.
+- Katkenud ühendus (nt telefoni ekraan lukustus, võrk kadus hetkeks) taastub ise.
+- Kui seadmed ei saa otse ühendust (asutuse võrk), kasutatakse varuteed (releeserver [Metered Open Relay](https://www.metered.ca/tools/openrelay/), konto `simmonitor`, tasuta pakett 500 MB kuus).
+- Kõige kindlam valik tunnis on **Üks arvuti + projektor**.
 
 ## Kasutusstatistika
 
-Kui monitor avatakse GitHub Pagesi aadressilt, loendatakse anonüümselt lehe avamised, valitud režiim (uus või jätkatud sessioon, üks arvuti, kahe akna režiim, wifi) ja keel. Kasutatakse teenust [GoatCounter](https://www.goatcounter.com/): küpsiseid ei kasutata, nimesid, IP-aadresse, ühenduskoode ega patsiendi näitajaid ei salvestata. Kui fail avatakse arvutist (`file://`) või internetti pole, ei saadeta midagi. Täpsemalt kasutusjuhendi jaotises 7.
+Kui monitor avatakse GitHub Pagesi aadressilt, loendatakse anonüümselt lehe avamised, valitud režiim (uus või jätkatud sessioon, üks arvuti, kahe akna režiim, wifi: juhtpult, monitor või teine pult) ja keel. Kasutatakse teenust [GoatCounter](https://www.goatcounter.com/): küpsiseid ei kasutata, nimesid, IP-aadresse, ühenduskoode ega patsiendi näitajaid ei salvestata. Kui fail avatakse arvutist (`file://`) või internetti pole, ei saadeta midagi. Täpsemalt kasutusjuhendi jaotises 7.
 
 ## Kolmanda osapoole teegid
 
@@ -40,6 +47,8 @@ Laaditakse ainult wifi-ühenduse loomisel, cdn.jsdelivr.net kaudu:
 
 - [PeerJS](https://github.com/peers/peerjs) 1.5.4 (MIT), koos avaliku PeerJS-serveriga ühenduse loomiseks
 - [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4 (MIT)
+
+Varutee releeserver: [Metered Open Relay](https://www.metered.ca/tools/openrelay/) (`simmonitor.metered.live`). Sinna saadetakse ainult ühenduse loomiseks vajalik päring, mitte patsiendi näitajaid ega isikuandmeid.
 
 ## Litsents
 
