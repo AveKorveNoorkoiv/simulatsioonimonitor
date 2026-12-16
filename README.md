@@ -24,11 +24,13 @@ Avalehel on kolm valikut:
 | Valik | Kuidas |
 |---|---|
 | **Alusta uut sessiooni** | Juhtpult on selles seadmes (arvuti või telefon). Ekraanile tuleb QR-kood ja 6-kohaline kood |
-| **Monitori ooteekraan** | Tahvel, teler või arvuti on monitor: sisesta kood või skanni QR-kood kaameraga |
+| **Monitori ooteekraan** | Arvuti, teler või tahvel on monitor. Ekraanile tuleb QR-kood: skanni see telefoniga ja telefonist saab juhtpult. Teine võimalus: sisesta juhtpuldi kood |
 | **Üks arvuti + projektor** | Vajuta **Juhtpult → Ava instruktori aken**, lohista monitori aken projektorile |
 | Ilma internetita | Laadi `index.html` alla ja ava see arvutis. Kahe akna režiim töötab ka ilma internetita |
 
 ### Wifi-ühendus
+
+**Tavaline kasutus:** ava projektoriga arvutis **Monitori ooteekraan** ja skanni ekraanil olev QR-kood telefoniga. Telefonist saab juhtpult, arvuti jääb monitoriks.
 
 - Sessiooni loonud seade on **juhtpult**. Teine seade liitub koodi või QR-koodiga kas **monitorina** või **teise puldina** (juhtpuldis QR-koodi kohal valik „Monitorile“ / „Teisele puldile“, ooteekraanil „Ühenda monitorina“ / „Ühenda puldina“). Seadme roll on kirjas juhtpuldi ülaosas.
 - Ühendus kasutab seadmetevahelist otseühendust (WebRTC). Mõlemad seadmed vajavad internetti.
