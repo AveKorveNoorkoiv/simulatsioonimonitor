@@ -10,7 +10,7 @@ Patsiendimonitori simulaator tervishoiuõppe simulatsioonideks. Instruktor muuda
 
 - EKG (II juhe) ja rütmid: siinus, kodade virvendus, VT, VF, asüstoolia, PEA
 - SpO₂ pletüsmogramm, EtCO₂ kapnogramm (kPa või mmHg), hingamissagedus, NIBP, temperatuur
-- Alarmid ja helid, valmisstsenaariumid, CPR-metronoom
+- Alarmid ja helid (alarmi helitugevus: **Vali** – kõrgem, valjem ja sagedasem signaal, vaikimisi – või **Tavaline**; Täpsem → Seaded), valmisstsenaariumid, CPR-metronoom
 - Defibrillaator: AED, manuaalne laadimine ja šokk, sünkroonne kardioversioon (SYNC), väline stimulatsioon
 - Sündmuste logi järelaruteluks
 - Kuus keelt: eesti, inglise, saksa, hispaania, prantsuse ja läti (ka sisseehitatud kasutusjuhend). Läti tõlge on katsetamiseks ja selle vaatavad üle Läti kolleegid.
