@@ -1709,8 +1709,8 @@ function updateNumerics(){
     const gapMs = top===2 ? 5000 : 10000;
     if(Date.now() - lastAlarmSound > gapMs){
       lastAlarmSound = Date.now();
-      if(top===2){ [0,.18,.36,.8,.98].forEach(w=>tone(988,.13,w,.22)); }
-      else { [0,.25,.5].forEach(w=>tone(660,.18,w,.18)); }
+      if(top===2) [0,.20,.40,.80,1.00].forEach(w=>tone(1500,.17,w,.65,"square")); }
+      else  [0,.30,.60].forEach(w=>tone(1000,.22,w,.45,"triangle")); }
     }
   }
   $("clock").textContent = fmtTime(new Date());
